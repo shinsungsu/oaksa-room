@@ -138,6 +138,25 @@ details{border-top:1px solid var(--line);padding:12px 0}
 summary{cursor:pointer;font-weight:700}
 .cta{display:inline-block;background:var(--gold);color:#17140F;font-weight:700;padding:14px 26px;border-radius:40px;text-decoration:none;margin:8px 8px 0 0}
 footer{color:var(--muted);font-size:14px;margin-top:48px}
+
+body{word-break:keep-all;overflow-wrap:break-word}
+.facts th{white-space:nowrap;width:1%;padding-right:18px}
+.hero{height:auto;aspect-ratio:1320/365;object-fit:cover}
+.card div{font-size:15px;line-height:1.5}
+.blog{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.blog a,.blog div.soon{display:block;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;color:var(--ivory)}
+.blog b{display:block;color:var(--gold);margin-bottom:4px}
+.blog span{font-size:14px;color:var(--muted)}
+@media (max-width:600px){
+ header .kicker{font-size:13.5px} h1{font-size:26px;line-height:1.3} h1 span{font-size:40px;line-height:1.2}
+ .wrap{padding:24px 16px 56px}
+ .lead{font-size:16.5px}
+ h2{font-size:23px;margin-top:40px;padding-top:26px}
+ .facts th,.facts td{padding:11px 6px;font-size:15px}
+ .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+ .blog{grid-template-columns:1fr}
+ .cta{padding:12px 22px;font-size:15px}
+}
 </style>
 </head>
 <body>
@@ -146,8 +165,8 @@ footer{color:var(--muted);font-size:14px;margin-top:48px}
 <div class="kicker">2026.12.9 – 12.19 · 부여읍 성왕로 222-1 · 무료</div>
 <h1><span>오악사의 방</span><br>부여 다섯 악사 퀴즈 체험</h1>
 <p class="lead"><strong>오악사의 방</strong>은 2026년 12월 9일부터 19일까지 충청남도 부여군 부여읍 성왕로 222-1에서 운영하는 무료 체험 공간입니다. 국보 백제금동대향로에 새겨진 다섯 악사를 나무 조각상으로 만나고, 매장 앞 롤스크린 QR 퀴즈 5문항과 '나와 닮은 악사' 테스트를 마치면 깜짝 놀랄 만한 선물을 드립니다.</p>
-<img class="hero" src="osaksa-group.jpg" alt="오악사의 방 - 채색한 다섯 악사 나무 조각상이 나란히 앉아 있는 모습" width="1200" height="800">
-<a class="cta" href="https://naver.me/5g4Z5mJj">위치·참여 안내 바로가기</a>
+<img class="hero" src="osaksa-group.jpg" alt="오악사의 방 - 채색한 다섯 악사 나무 조각상이 나란히 앉아 있는 모습" width="1320" height="365">
+<a class="cta" href="https://naver.me/5g4Z5mJj">위치 확인</a>
 <a class="cta" href="#how">참여 방법 보기</a>
 </header>
 
@@ -156,11 +175,18 @@ footer{color:var(--muted);font-size:14px;margin-top:48px}
 <tr><th>이름</th><td>오악사의 방 (다섯 악사의 방)</td></tr>
 <tr><th>기간</th><td>2026년 12월 9일 ~ 12월 19일(토)</td></tr>
 <tr><th>QR 퀴즈</th><td>매일 (매장 앞 롤스크린)</td></tr>
-<tr><th>선물·체험 공방</th><td>금·토·일 오전 11시 ~ 오후 9시 (월~목은 청년 작업 공방)</td></tr>
+<tr><th>선물·체험</th><td>금·토·일 오전 11시 ~ 오후 9시 (월~목은 청년 작업 공방)</td></tr>
 <tr><th>장소</th><td>충청남도 부여군 부여읍 성왕로 222-1</td></tr>
 <tr><th>참가비</th><td>무료, 예약 없음 · 한 바퀴 약 10분</td></tr>
 <tr><th>운영</th><td>팀 윤색 (2026 부여 솔버톤)</td></tr>
 </table>
+
+
+<h2 id="blog">블로그로 더 알아보기</h2>
+<div class="blog">
+<div class="soon" id="blog1"><b>① 참여 방법 총정리</b><span>QR 퀴즈부터 선물 받기까지 · 곧 공개</span></div>
+<div class="soon" id="blog2"><b>② 다섯 악사 이야기</b><span>향로 속 악사와 악기 소개 · 곧 공개</span></div>
+</div>
 
 <h2 id="how">참여 방법</h2>
 <ol>
@@ -173,8 +199,8 @@ footer{color:var(--muted);font-size:14px;margin-top:48px}
 <h2>오악사란? 백제금동대향로의 다섯 악사</h2>
 <p>오악사(五樂師, Five Musicians)는 국보 백제금동대향로 뚜껑 꼭대기, 봉황 아래 산봉우리에 둘러앉아 악기를 연주하는 다섯 악사입니다. 백제금동대향로는 1993년 부여 능산리 절터에서 출토되었고 높이는 61.8cm입니다. 오악사의 방의 조각상은 부여에서 전통공예를 배운 청년 공예가들이 나무로 직접 깎았습니다.</p>
 <div class="grid">
-<div class="card"><img src="baekjegeum.jpg" alt="백제금 악사 나무 조각상" loading="lazy"><div><b>① 백제금</b>무릎 위에 얹고 줄을 뜯는 현악기</div></div>
-<div class="card"><img src="baeso.jpg" alt="배소 악사 나무 조각상" loading="lazy"><div><b>② 배소</b>길이가 다른 대나무 관을 묶은 악기</div></div>
+<div class="card"><img src="baekjegeum.jpg" alt="백제금 악사 나무 조각상" loading="lazy"><div><b>① 백제금</b>무릎에 얹고 줄을 뜯는 현악기</div></div>
+<div class="card"><img src="baeso.jpg" alt="배소 악사 나무 조각상" loading="lazy"><div><b>② 배소</b>대나무 관을 묶어 부는 악기</div></div>
 <div class="card"><img src="samhyeon.jpg" alt="백제삼현 악사 나무 조각상" loading="lazy"><div><b>③ 백제삼현</b>줄이 세 개인 현악기</div></div>
 <div class="card"><img src="jongjeok.jpg" alt="종적 악사 나무 조각상" loading="lazy"><div><b>④ 종적</b>세로로 부는 피리</div></div>
 <div class="card"><img src="buk.jpg" alt="북 악사 나무 조각상" loading="lazy"><div><b>⑤ 북</b>박자를 여는 타악기</div></div>
